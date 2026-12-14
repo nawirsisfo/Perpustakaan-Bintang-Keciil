@@ -1,0 +1,9 @@
+{
+  "name": "Perpustakaan Bintang Kecil",
+  "short_name": "Bintang Kecil",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F5F6FC",
+  "theme_color": "#3F51B5",
+  "description": "Aplikasi Perpustakaan Digital Bintang Kecil"
+}
